@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+  <head>    
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="./js/script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Bookmark</title>
+  </head>
+
+  <body class="overflow-x-hidden">
+    <!--Nav container-->
+    <nav class=" container-section">
+      
+      <div class="relative flex justify-between items-center bg-gray-50">
+        <a href="#">
+          <img class="z-30" src="./images/logo-bookmark.svg" alt="" />
+        </a>  
+       
+          <!--Hamburger Button-->
+          <div  class="md:hidden">
+          <button id="menu-btn" class="outline-none hamburger block z-50 md:hidden">
+            <span class="hamburger-top"></span>
+            <span class="hamburger-middle"></span>
+            <span class="hamburger-bottom"></span>
+          </button>
+        </div>
+
+        <div class="hidden md:flex space-x-4 space-y-0 items-center">
+             <div class="group">
+              <a href="#features">Features</a>
+              <div class="mx-2 group-hover:border-b group-hover:border-black"></div>
+             </div>
+             <div class="group">
+              <a href="#download_buttons">Download</a>
+              <div class="mx-2 group-hover:border-b group-hover:border-black"></div>
+             </div>
+             <div class="group">
+              <a href="#frequently_asked_questions">FAQ</a>
+              <div class="mx-2 group-hover:border-b group-hover:border-black"></div>
+             </div>
+            <button class="bg-softRed rounded-xl px-8 py-2 ">Login</button>
+          </div>
+
+          <!--HAMBURGER MENU-->
+       <div id="menu" class="absolute hidden flex-col bg-softBlue top-0  left-0 h-screen w-screen px-12 py-60 text-center z-40 space-y-20 "> 
+
+        <div class="text-2xl text-white group">
+          <a href="#">About</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50 "></div>
+        </div>
+        <div class="text-2xl text-white group">
+          <a href="#">Carreers</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+        </div>
+        <div class="text-2xl text-white group">
+          <a href="#">Events</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+        </div>
+        <div class="text-2xl text-white group">
+          <a href="#">Products</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+        </div>
+        <div class="text-2xl text-white group">
+          <a href="#">Support</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+        </div>
+      
+
+       </div>
+
+
+
+        </div>
+
+      </div>
+    </nav>
+
+     
+
+
+       <!--Hero Section-->
+    <section id="hero">
+      <!--@todo Hamburger Menu-->
+
+      <!--Hero Container-->
+      <div class="container-section flex flex-col-reverse mx-auto md:flex-row ">
+        <!--Hero Content-->
+        <div class="flex flex-col text-center mx-auto md:w-1/2 md:text-left pt-20 space-y-12">
+          <h1 class="text-4xl md:text-6xl md:text-left font-bold leading-9 mb-4 max-w-sm">A Simple Bookmark Manager</h1>
+          <p class="text-grayishBlue mb-4 max-w-sm">A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load instantly. Try it for free.</p>
+          <div class="flex  space-x-4 mx-auto w-full">
+            <button class="text-white bg-softBlue rounded-xl px-8 py-2 hover:scale-105 ">Get it on Chrome</button>
+            <button class="bg-softRed rounded-xl px-8 py-2 hover:scale-105">Get it on Firefox</button>
+          </div>
+        </div>
+        <!--Hero Image-->
+        <div class="relative mx-auto md:w-1/2  md:justify-center md:items-center md:mx-0 md:mb-0 ">
+          <img src="./images/illustration-hero.svg" alt="" class="relative z-10 md:top-24 overflow-x-visible"/>
+          <div class="absolute bg-hero">
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <!--Feature Container-->
+      <div class="container-section mt-20">
+        <!--Feature Content-->
+        <div class="flex flex-col mx-auto space-y-8">
+          <!--Feature Header-->
+          <div>
+            <h1 class="text-4xl text-center font-bold md:text-6xl">Features</h1>
+          </div>
+          <!--Feature Paragraph-->
+          <div class="text-grayishBlue text-center mx-auto max-w-sm md:max-w-lg ">
+            <p class="text-grayishBlue mb-4 max-w-sm md:max-w-xl">Our aim is to make it quick and easy for you to access your favourite websites. Your bookmarks sync between your devices so you can access them on the go.</p>
+          </div>
+
+           </section>
+
+           <!--Feature Tabs Section-->
+          <section id="tabs">
+            <!--Tabs Container-->
+            <div class="container-section mt-20">
+              <!--Tabs Content-->
+              <div class="flex flex-col space-y-6 mx-auto w-full md:flex-row md:space-x-4 md:space-y-0 ">
+          
+
+              <!--TAB 1-->
+              <div data-target="panel-1" class="tab flex justify-center mx-auto md:border-b-0 font-bold text-center hover:text-softRed  md:w-1/3">
+              <div data-target="panel-1" class=" border-b-2 border-softRed py-3 w-full"> 
+                Simple Bookmarking
+              </div>
+            </div>
+
+            <!--TAB 2-->
+            <div data-target="panel-2" class="tab flex justify-center mx-auto md:border-b-2 font-bold text-center hover:text-softRed  md:w-1/3">
+              <div data-target="panel-2" class=" py-3 w-full"> 
+                Speedy Searching
+              </div>
+            </div>
+
+            <!--TAB 3-->
+            <div data-target="panel-3" class="tab flex justify-center mx-auto md:border-b-2 font-bold text-center hover:text-softRed  md:w-1/3">
+              <div data-target="panel-3" class="  py-3 w-full"> 
+                Easy Sharing
+              </div>
+            </div>
+
+            </div>
+            </div>
+            </section>
+            
+           
+            <!--Feature Panels Section-->
+          <section id="panels">
+            <!--Feature Panel Container-->
+          <div class="container-section  ">
+            <!--Feature Panels-->
+            <div>
+              <!--Feature Panel 1-->
+              <div class="flex flex-col md:flex-row  space-y-16 panel panel-1">
+                <!--image-->
+                <div class="relative  md:w-1/2 md:mr-20">
+                  <img src="./images/illustration-features-tab-1.svg" alt=""
+                   class="relative w-full z-10 top-24">
+                   <div class="bg-hero-left">
+
+                   </div>
+                </div>
+                <!--Feature hading and paragraph-->
+                <div class="relative flex flex-col space-y-8 md:w-1/2 text-center md:text-left   py-16">
+                  <h1 class="text-4xl md:text-6xl font-bold leading-9 mb-4 max-w-sm mx-auto md:text-left">Simple Bookmarking</h1>
+                  <p class="text-grayishBlue mb-4 max-w-sm mx-auto text-center md:text-left">A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load instantly. Try it for free.</p>
+                  <button class="md:mx-14 md:w-1/3 mx-auto px-4 py-2 bg-softBlue text-white ">
+                    More Info
+                  </button>
+                </div>
+              </div>
+
+              <!--Feature Panel 2-->
+              <div class="hidden flex flex-col md:flex-row  space-y-16 panel panel-2">
+                <!--image-->
+                <div class="relative  md:w-1/2 md:mr-20">
+                  <img src="./images/illustration-features-tab-2.svg" alt=""
+                   class="relative w-full z-10 top-24">
+                   <div class="bg-hero-left">
+
+                   </div>
+                </div>
+                <!--Feature hading and paragraph-->
+                <div class="relative flex flex-col space-y-8 md:w-1/2  md:text-left  py-16">
+                  <h1 class="text-4xl md:text-6xl font-bold leading-9 mb-4 max-w-sm mx-auto text-center md:text-left ">Speedy Searching</h1>
+                  <p class="text-grayishBlue mb-4 max-w-sm mx-auto text-center md:text-left">A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load instantly. Try it for free.</p>
+                  <button class="md:mx-14 md:w-1/3 mx-auto px-4 py-2 bg-softBlue text-white ">
+                    More Info
+                  </button>
+                  </div>
+                 
+                </div>
+              </div>
+
+              <!--Feature Panel 3-->
+              <div class="hidden flex flex-col md:flex-row space-y-16 panel panel-3">
+                <!--image-->
+                <div class="relative  md:w-1/2 md:mr-20">
+                  <img src="./images/illustration-features-tab-3.svg" alt=""
+                   class="relative w-full z-10 top-24">
+                   <div class="bg-hero-left">
+
+                   </div>
+                </div>
+                <!--Feature hading and paragraph-->
+                <div class="relative flex flex-col space-y-8 md:w-1/2 text-center md:text-left  py-16">
+                  <h1 class="text-4xl md:text-6xl font-bold leading-9 mb-4 max-w-sm mx-auto md:text-left ">Easy Sharing</h1>
+                  <p class="text-grayishBlue mb-4 max-w-sm mx-auto text-center md:text-left">A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load instantly. Try it for free.</p>
+                  <button class="md:mx-14 md:w-1/3 mx-auto px-4 py-2 bg-softBlue text-white ">
+                    More Info
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          </section>
+
+          <!--Download Buttons Section-->
+        <section id="download_buttons">
+          <!--Download Buttons Container-->
+          <div class="container-section mt-20 ">
+            <!--Download Buttons Card-->
+          <div class="flex flex-col md:flex-row space-y-16 md:space-y-0 md:space-x-8">
+
+              <!--Dowload Button Card 1-->
+              <div class="w-full md:w-1/3">
+                <div class="flex flex-col space-y-4 shadow-2xl mx-auto text-center  p-12 border">
+                <img src="./images/logo-chrome.svg" alt="" class="mx-auto hover:scale-110">
+                <h1 class="text-2xl font-bold">Add to Chrome</h1>
+                <p class="text-grayishBlue">Minimum version 62</p>
+                <img src="./images/bg-dots.svg" alt="" class="w-full">
+                <button class="px-4 py-2 bg-softBlue text-white  hover:bg-softRed ">
+                  Add & Install Extension
+                </button>
+              </div>
+              </div>
+              
+              <!--Dowload Button Card 2-->
+              <div class="w-full md:w-1/3 ">
+                <div class="flex flex-col space-y-4 shadow-2xl mx-auto text-center p-12 border md:mt-8">
+                <img src="./images/logo-firefox.svg" alt="" class="mx-auto hover:scale-110">
+                <h1 class="text-2xl font-bold">Add to Firefox</h1>
+                <p class="text-grayishBlue">Minimum version 55</p>
+                <img src="./images/bg-dots.svg" alt="" class="w-full">
+                <button class="px-4 py-2 bg-softBlue text-white hover:bg-softRed ">
+                  Add & Install Extension
+                </button>
+              </div>
+              </div>
+              
+              <!--Dowload Button Card 3-->
+              <div class="w-full md:w-1/3">
+                <div class="flex flex-col space-y-4 shadow-2xl mx-auto text-center p-12 border md:mt-16">
+                <img src="./images/logo-opera.svg" alt="" class="mx-auto hover:scale-110">
+                <h1 class="text-2xl font-bold">Add to Opera</h1>
+                <p class="text-grayishBlue">Minimum version 46</p>
+                <img src="./images/bg-dots.svg" alt="" class="w-full">
+                <button class="px-4 py-2 bg-softBlue text-white  hover:bg-softRed ">
+                  Add & Install Extension
+                </button>
+              </div>
+              </div>
+              
+            </div>
+          </div>
+
+        </section> 
+        
+         <!--Frequently Asked Question-->
+
+    
+
+    <section id="frequently_asked_questions">
+
+      <div class="containe-section mx-auto border rounded-t-xl border-t-none shadow-xl max-w-6xl mt-16">
+
+         <div class="container-section mx-auto  rounded-xl">
+        <h5 class="text-center text-2xl font-alata mb-16 font-bold ">Frequently Asked Questions</h5>
+        
+          <p class="text-center mx-auto max-w-sm font-alata text-grayishBlue font-bold">Here are some of our FAQs. If you have any other questions you'd like answered please feel free to email us.</p>
+      </div>
+
+        <!--Tabs Container-->
+        <div class="max-w-2xl mx-auto p-6">
+          <!--Tab 1 item container-->
+        <div class="mx-auto py-1 border-b-2 outline-none group overflow-hidden" tabindex="1">
+          <!--Tab 1 content-->
+          <div
+        class="flex items-center justify-between cursor-pointer
+              group-hover:text-softRed group-focus:text-softRed
+              font-bold text-grayishBlue transition duration-300 ease group"
+      >
+          <div class="text-alata group-hover:text-softRed group-focus:text-softRed">
+            What is Bookmark?
+          </div>
+           <div class="transition duration-500 group-focus:-rotate-180 ease group group-focus:text-softRed">
+          <img src="./images/icon-arrow.svg" alt="" class="">
+          
+        </div>
+        
+       
+        </div>
+        <div class="mt-8 overflow-hidden max-h-0 group-focus:max-h-screen mb-4">
+
+          A bookmark is a tool that helps you save and organize web pages so you can quickly return to them later. Instead of remembering long URLs or searching again, bookmarks let you access your favorite or important pages with a single click.
+          </div>
+       
+      </div>
+
+      <!--Tab 2 item container-->
+        <div class="mx-auto py-1 border-b-2 outline-none group overflow-hidden" tabindex="2">
+          <!--Tab 2 content-->
+          <div
+        class="flex items-center justify-between cursor-pointer
+              group-hover:text-softRed group-focus:text-softRed
+              font-bold text-grayishBlue transition duration-300 ease group"
+      >
+          <div class="text-alata group-hover:text-softRed group-focus:text-softRed">
+            How can I request a new browser?
+          </div>
+           <div class="transition duration-500 group-focus:-rotate-180 ease group group-focus:text-softRed">
+          <img src="./images/icon-arrow.svg" alt="" class="">
+          
+        </div>
+        
+       
+        </div>
+        <div class="mt-8 overflow-hidden max-h-0 group-focus:max-h-screen mb-4">
+          To request a new browser, simply contact the support or IT team responsible for managing your system or application. Provide details about the browser you need, including its name, version, and the reason for your request.
+
+    </div>
+       
+      </div>
+
+      <!--Tab 3 item container-->
+        <div class="mx-auto py-1 border-b-2 outline-none group overflow-hidden" tabindex="2">
+          <!--Tab 3 content-->
+          <div
+        class="flex items-center justify-between cursor-pointer
+              group-hover:text-softRed group-focus:text-softRed
+              font-bold text-grayishBlue transition duration-300 ease group"
+      >
+          <div class="text-alata group-hover:text-softRed group-focus:text-softRed">
+            Is there a mobile app?
+          </div>
+           <div class="transition duration-500 group-focus:-rotate-180 ease group group-focus:text-softRed">
+          <img src="./images/icon-arrow.svg" alt="" class="">
+          
+        </div>
+        
+       
+        </div>
+        <div class="mt-8 overflow-hidden max-h-0 group-focus:max-h-screen mb-4">
+          Yes, our service is available as a mobile app for both iOS and Android devices. The app allows you to access your bookmarks on the go, sync your data across devices, and enjoy the same features as the desktop version in a mobile-friendly experience.
+        </div>
+        
+      </div>
+    </section>
+
+    <section id="newsletter">
+      <!--Newsletter Container-->
+      <div class="section-container mx-auto max-w-6xl bg-softBlue rounded-t-xl p-8">
+        <h4 class="uppercase text-center text-white mx-auto mb-8">35,000+ already joined</h4>
+        <h2 class="font-bold text-white mx-auto text-center mb-8 max-w-sm text-3xl">Stay up-to-date with what we're doing</h2>
+        <div class="flex flex-col mx-auto ">
+          <input type="text" placeholder="Enter your emaill address:" class="mx-auto p-3 rounded-lg w-full md:w-1/2  mb-4">
+        <button class="text-white bg-softRed rounded-xl px-8 py-2 hover:scale-105 mx-auto ">Contact Us</button>
+        </div>
+        
+
+      </div>
+    </section>
+
+
+    <!--footer-->
+      <footer>
+        <!--footer container-->
+        <div class="container-section mx-auto bg-veryDarkBlue ">
+          <!--footer content-->
+          <div class="flex flex-col items-center mx-auto space-y-8 ">
+            
+              <img src="./images/logo-bookmark-footer.svg" alt="" class="mx-auto">
+          
+            <div class="group">
+              <a href=""class="text-zinc-500 text-alata group-hover:text-white">FEAUTURES</a>
+              <div class="group-hover:border-b-2 group-hover:border-white ">
+
+              </div>
+            </div>
+
+            <div class="group">
+              <a href=""class="text-zinc-500 text-alata group-hover:text-white">DOWNLOAD</a>
+              <div class="group-hover:border-b-2 group-hover:border-white ">
+
+              </div>
+            </div>
+
+            <div class="group">
+              <a href=""class="text-zinc-500 text-alata group-hover:text-white">CONTACT</a>
+              <div class="group-hover:border-b-2 group-hover:border-white ">
+
+              </div>
+              </div>
+
+              <!--social media icons-->
+              <div class="flex space-x-4 mt-8">
+                <img src="./images/icon-facebook.svg" alt="" class="hover:scale-125 hover:opacity-75">
+                <img src="./images/icon-twitter.svg" alt="" class="hover:scale-125 hover:opacity-75">
+                
+              </div>
+            
+        </div>
+      </footer>
+  
+  </body>
+</html>

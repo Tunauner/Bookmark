@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.container-section {
+    @apply container p-6 max-w-6xl mx-auto
+}
+
+
+.hamburger {
+  cursor: pointer;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  transition: all 0.25s;
+}
+
+/* ÇUBUKLAR */
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+  position: absolute;
+  width: 24px;
+  height: 2px;
+  left: 0;
+  background: black;
+  transition: all 0.5s;
+  
+}
+
+/* ÇUBUKLARIN DİKEY KONUMU */
+.hamburger-top {
+  top: 0;
+  
+}
+
+.hamburger-middle {
+  top: 7px;
+}
+
+.hamburger-bottom {
+  top: 14px;
+}
+
+.open {
+   transform: rotate(90deg); 
+}
+
+.open .hamburger-top{
+    transform: rotate(45deg) translateY(6px) translateX(6px)
+    
+}
+
+.open .hamburger-middle{
+    display:none
+}
+
+.open .hamburger-bottom{
+    transform: rotate(-45deg) translateY(-4px) translateX(5px)
+ }
+
+ @media screen(md){
+    .bg-hero{
+    width:2000px;
+    height:300px;
+    left:30%;
+    @apply absolute rounded-l-full top-32 bg-softBlue;
+ }
+ }
+
+  @media screen(md){
+    .bg-hero-left{
+    width:2000px;
+    height:300px;
+    right:60%;
+    @apply absolute rounded-full top-60 bg-softBlue;
+ }
+ }
+ 
+
+
+ 
+ 
